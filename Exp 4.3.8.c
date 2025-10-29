@@ -1,0 +1,36 @@
+/*4.3.*/
+int main(){
+	int i,j,k;
+	printf("Name - Ujjawal Singh Solanki \nSAP ID - 590020072 \nCourse - BCA \nBatch-B5");
+	printf("\n----------------------------------------------------------------\n");
+	
+	for(i=1;i<=5;i++){
+		for(k=1;k<=5-i;k++){	// space
+			printf(" ");
+		}
+		for(j=1;j<i;j++){//uper half
+			printf("%d ",j);
+		}
+		for(j=i;j>=1;j--){//upper half
+			printf("%d ",j);
+		}
+		
+		printf("\n");
+	}
+	
+	for(i=5;i>=1;i--){  
+		for(k=6;k>=i;k--){	// space
+			printf(" ");
+		}
+		for(j=1;j<=i-1;j++){
+			printf("%d",j);
+		}
+		for(j=i-2;j>=1;j--){//upper half
+			printf("%d",j);
+		}
+		
+		printf("\n");
+	}
+	
+
+}
